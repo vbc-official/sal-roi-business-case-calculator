@@ -1,0 +1,17 @@
+{
+  "name": "sal-roi-business-case-calculator",
+  "displayName": "Co-Building Defensible Customer ROI Business Cases for Buyers (Đồng xây dựng hồ sơ chứng minh ROI thuyết phục cấp lãnh đạo tài chính)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sal-roi-business-case-calculator",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Co-Building Defensible Customer ROI Business Cases for Buyers | Đồng xây dựng hồ sơ chứng minh ROI thuyết phục cấp lãnh đạo tài chính - Phối hợp cùng người ủng hộ bên mua lập bài toán",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sal-roi-business-case-calculator (Đồng xây dựng hồ sơ chứng minh ROI thuyết phục cấp lãnh đạo tài chính) to my current task",
+    "Validate inputs and checklist for sal-roi-business-case-calculator"
+  ]
+}
